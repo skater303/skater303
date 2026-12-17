@@ -8,11 +8,11 @@ Systems architect and full-stack builder focused on **local-first AI control pla
 
 ## Featured Work
 
-| Project | Focus & Architecture | Stack | Status |
-| --- | --- | --- | --- |
-| **[synapse-OS](https://github.com/skater303/synapse-OS)** | Personal intelligence & bounded AI agent control plane — local-first, model-agnostic blueprint with scoped grants and audit trails | Rust (Tokio, Axum, SQLx), SQLite / PostgreSQL | Architecture & Blueprint |
-| **[slotforge](https://github.com/skater303/slotforge)** | Multi-tenant resource & appointment booking platform — enforced Modular Monolith (`dependency-cruiser`), PostgreSQL 16 `FORCE RLS` + GiST exclusion, Async Outbox, OpenTelemetry, STRIDE & ADRs | TypeScript, Fastify, React, PostgreSQL | Architecture Showcase |
-| **[lendloop](https://github.com/skater303/lendloop)** | Neighborhood tool-lending board — server-enforced Convex RBAC, public data minimization, bidirectional HMAC-SHA256 n8n automations with replay protection & idempotency | Next.js, TypeScript, Clerk, Convex, n8n | Complete App |
+| Project | Focus & Architecture | Stack | Deep Links | Status |
+| --- | --- | --- | --- | --- |
+| **[synapse-OS](https://github.com/skater303/synapse-OS)** | Personal intelligence & bounded AI agent control plane — local-first, model-agnostic blueprint with scoped grants and audit trails | Rust (Tokio, Axum, SQLx), SQLite / PostgreSQL | [Architecture](https://github.com/skater303/synapse-OS/blob/main/docs/ARCHITECTURE.md) · [Security](https://github.com/skater303/synapse-OS/blob/main/SECURITY.md) | Architecture & Blueprint |
+| **[slotforge](https://github.com/skater303/slotforge)** | Multi-tenant resource & appointment booking platform — enforced Modular Monolith (`dependency-cruiser`), PostgreSQL 16 `FORCE RLS` + GiST exclusion, Async Outbox, OpenTelemetry, STRIDE & ADRs | TypeScript, Fastify, React, PostgreSQL | [C4 & STRIDE](https://github.com/skater303/slotforge/blob/main/docs/architecture/security-threat-model.md) · [6 ADRs](https://github.com/skater303/slotforge/tree/main/docs/adr) | Architecture Showcase |
+| **[lendloop](https://github.com/skater303/lendloop)** | Neighborhood tool-lending board — server-enforced Convex RBAC, public data minimization, bidirectional HMAC-SHA256 n8n automations with replay protection & idempotency | Next.js, TypeScript, Clerk, Convex, n8n | [Security Model](https://github.com/skater303/lendloop/blob/main/SECURITY.md) · [n8n Workflows](https://github.com/skater303/lendloop/tree/main/n8n/workflows) | Complete App |
 
 ## Engineering Principles
 
